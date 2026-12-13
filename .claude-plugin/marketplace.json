@@ -1,0 +1,13 @@
+{
+  "name": "dbgc",
+  "description": "DBGC, the Digital Boardgame Creator.",
+  "owner": { "name": "DBGC contributors" },
+  "plugins": [
+    {
+      "name": "dbgc",
+      "source": "./",
+      "description": "From a board game idea to a good-looking, balanced game you can play online with friends. Any kind of game, any stack.",
+      "category": "development"
+    }
+  ]
+}

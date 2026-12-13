@@ -1,0 +1,12 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "dbgc",
+  "displayName": "DBGC — Digital Boardgame Creator",
+  "version": "0.1.0",
+  "description": "From a board game idea to a good-looking, balanced game you can play online with friends. Any kind of game, any stack.",
+  "author": { "name": "DBGC contributors" },
+  "license": "MIT",
+  "keywords": ["board game", "game design", "balance", "art direction", "multiplayer"],
+  "skills": ["./core/skills", "./adapters/antigravity/skills"],
+  "suggestedPrompts": ["/dbgc-create a card game about…", "/dbgc-status"]
+}

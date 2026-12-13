@@ -1,0 +1,12 @@
+{
+  "name": "dbgc",
+  "displayName": "DBGC — Digital Boardgame Creator",
+  "version": "0.1.0",
+  "description": "From a board game idea to a good-looking, balanced game you can play online with friends. Any kind of game, any stack.",
+  "author": { "name": "DBGC contributors" },
+  "license": "MIT",
+  "keywords": ["board game", "game design", "balance", "art direction", "multiplayer"],
+  "commands": "./adapters/claude/commands/",
+  "agents": ["./adapters/claude/agents/fresh-eyes.md"],
+  "skills": "./core/skills/"
+}

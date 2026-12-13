@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dbgc.invalid/schemas/sound-settings.schema.json",
+  "title": "DBGC sound settings",
+  "description": "What the sound lab exports: the person's tuned settings per sound id. Only sounds that differ from the game version are listed. The agent checks every id against the game's sound list and every value against its range before applying.",
+  "type": "object",
+  "required": ["format", "formatVersion", "labVersion", "soundListVersion", "sounds"],
+  "additionalProperties": false,
+  "properties": {
+    "format": { "const": "dbgc-sound-settings" },
+    "formatVersion": { "const": 1 },
+    "labVersion": { "type": "string", "description": "Version of the sound lab page that exported the file." },
+    "soundListVersion": { "type": "integer", "minimum": 1, "description": "The sound list's version when the lab was built. If it differs from the game's, ids or ranges may have changed." },
+    "game": { "type": "string" },
+    "exported": { "type": "string", "format": "date-time" },
+    "master": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": { "volume": { "type": "number", "minimum": 0, "maximum": 1 } }
+    },
+    "sounds": {
+      "type": "object",
+      "description": "Keyed by sound id from the game's sound list.",
+      "propertyNames": { "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+      "additionalProperties": {
+        "type": "object",
+        "required": ["params"],
+        "additionalProperties": false,
+        "properties": {
+          "params": {
+            "type": "object",
+            "description": "Keyed by param id. Numbers for numeric params, strings for choice params. Ranges come from the sound list, not this schema.",
+            "additionalProperties": { "type": ["number", "string"] }
+          },
+          "note": { "type": "string", "description": "Optional words from the person about this sound." }
+        }
+      }
+    },
+    "music": {
+      "type": "object",
+      "description": "Keyed by music id from the sound list.",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": { "volume": { "type": "number", "minimum": 0, "maximum": 1 } }
+      }
+    }
+  }
+}

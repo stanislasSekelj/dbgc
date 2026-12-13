@@ -1,0 +1,21 @@
+{
+  "format": "dbgc-sound-settings",
+  "formatVersion": 1,
+  "labVersion": "1.0.0",
+  "soundListVersion": 3,
+  "game": "example-game",
+  "exported": "2026-12-13T18:00:00Z",
+  "master": { "volume": 0.8 },
+  "sounds": {
+    "turn-start": {
+      "params": { "pitch": 392, "decay": 1.6, "volume": 0.55, "shape": "triangle" },
+      "note": "Warmer, a little lower"
+    },
+    "piece-place": {
+      "params": { "volume": 0.4 }
+    }
+  },
+  "music": {
+    "table-loop": { "volume": 0.25 }
+  }
+}
