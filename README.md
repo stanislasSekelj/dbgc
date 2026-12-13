@@ -20,6 +20,8 @@ claude plugin install dbgc --marketplace stanislasSekelj/dbgc
 
 Inside a Claude Code session, the same thing in two steps is `/plugin marketplace add stanislasSekelj/dbgc`, then `/plugin install dbgc@dbgc`.
 
+Either way, DBGC's marketplace is added to your user settings, even with `--scope project`. To try DBGC without installing anything, clone this repository and start Claude Code in your game's folder with `claude --plugin-dir <path to the clone>`.
+
 ## Your first playable game, in one session
 
 Make an empty folder for your game, open Claude Code there, and run:

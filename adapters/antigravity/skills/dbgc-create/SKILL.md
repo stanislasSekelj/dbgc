@@ -28,9 +28,9 @@ You are running the DBGC `create` step for the game in the current project.
 
 - Ask only what changes how the game is built. Look and feel wait until the game can be played (phase 5).
 - Ask in short rounds of 3 to 5 questions. Use the agent's question tool when it has one, otherwise a numbered list in one message.
-- Every question accepts "pick for me". When the person says that, state your pick and the reason in one line, and move on.
+- Every question accepts "pick for me". When the person says that, always make a pick: state it and the reason in one line, record it under **Picks made for the person**, and move on. A delegated answer is a pick, not an invention. For inspirations, pick one or two existing games whose mechanics fit the pitch and say which part fits; they are labelled as your pick, not as games the person loves.
 - If the person passed a pitch with the command, treat it as the answer to the first question.
-- Never invent an answer. Anything still unknown at the end goes into the brief's **Open questions**.
+- Never invent an answer the person neither gave nor delegated. Anything still unknown at the end goes into the brief's **Open questions**.
 
 ### Round 1 — the idea
 
