@@ -15,10 +15,10 @@ Any kind of game (cards, tiles, abstract strategy, asymmetric factions), in any 
 One command, in your terminal (Claude Code 2.1.292 or later):
 
 ```sh
-claude plugin install dbgc --marketplace OWNER/dbgc
+claude plugin install dbgc --marketplace stanislasSekelj/dbgc
 ```
 
-`OWNER/dbgc` is the GitHub repository this README lives in. Inside a Claude Code session, the same thing in two steps is `/plugin marketplace add OWNER/dbgc`, then `/plugin install dbgc@dbgc`.
+Inside a Claude Code session, the same thing in two steps is `/plugin marketplace add stanislasSekelj/dbgc`, then `/plugin install dbgc@dbgc`.
 
 ## Your first playable game, in one session
 
@@ -59,7 +59,7 @@ You choose how close the rules stay to whatever inspired them. Whatever you choo
 Google's Antigravity CLI (`agy`), which replaced Gemini CLI, uses the same skill files. One command:
 
 ```sh
-agy plugin install https://github.com/OWNER/dbgc
+agy plugin install https://github.com/stanislasSekelj/dbgc
 ```
 
 Then type `/dbgc-create` in a fresh folder (Antigravity has no `:` in command names, so every command is `/dbgc-<name>`). See [adapters/antigravity/README.md](adapters/antigravity/README.md). Other agents can follow [AGENTS.md](AGENTS.md) by hand.

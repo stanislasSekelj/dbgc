@@ -5,6 +5,8 @@
   "description": "From a board game idea to a good-looking, balanced game you can play online with friends. Any kind of game, any stack.",
   "author": { "name": "DBGC contributors" },
   "license": "MIT",
+  "homepage": "https://github.com/stanislasSekelj/dbgc",
+  "repository": "https://github.com/stanislasSekelj/dbgc",
   "keywords": ["board game", "game design", "balance", "art direction", "multiplayer"],
   "commands": "./adapters/claude/commands/",
   "agents": ["./adapters/claude/agents/fresh-eyes.md"],

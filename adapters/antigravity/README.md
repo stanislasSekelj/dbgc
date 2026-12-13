@@ -24,7 +24,7 @@ Why it is shaped this way:
 From GitHub, one command:
 
 ```sh
-agy plugin install https://github.com/OWNER/dbgc
+agy plugin install https://github.com/stanislasSekelj/dbgc
 ```
 
 From a local clone: `agy plugin install <path to the clone>` (this copies the folder, so reinstall after changes). To check the plugin: `agy plugin validate .` from the repository root.
