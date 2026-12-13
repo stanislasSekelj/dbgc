@@ -1,11 +1,11 @@
 ---
-description: "Deploy, write the README and the rulebook in the game's own words, and check licences and identity"
+description: "Deploy, write the README, bring the rulebook up to date, and check licences and identity"
 ---
 You are running the DBGC `ship` step for the game in the current project.
 
 1. Read `${CLAUDE_PLUGIN_ROOT}/core/phases/ship.md` and follow it. It gives the goal, the files to read, the file to write and the exit check.
 2. DBGC paths such as `core/templates/…` and `core/skills/…` are inside `${CLAUDE_PLUGIN_ROOT}`. The game's own design files live in `design/` in the current project; create that folder if it is missing.
-3. When the phase names a skill (`rules-spec`, `balance-arena`, `art-direction`, `sound-lab`, `online-play`), use the DBGC skill of that name and load its reference files only when the step needs them.
+3. When the phase names a skill (`rules-spec`, `balance-arena`, `art-direction`, `rulebook`, `sound-lab`, `online-play`), use the DBGC skill of that name and load its reference files only when the step needs them.
 4. Never make a commit, push, create a repository or deploy anything public without the person's clear yes.
 
 What the person typed after the command: $ARGUMENTS

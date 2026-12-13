@@ -9,7 +9,7 @@ You are running the DBGC `tune` step for the game in the current project.
 
 - Follow the phase below. It gives the goal, the files to read, the file to write and the exit check.
 - The game's own design files live in `design/` in the current project; create that folder if it is missing.
-- When the phase names a skill (`rules-spec`, `balance-arena`, `art-direction`, `sound-lab`, `online-play`), use the DBGC skill of that name, and read its reference files only when the step needs them.
+- When the phase names a skill (`rules-spec`, `balance-arena`, `art-direction`, `rulebook`, `sound-lab`, `online-play`), use the DBGC skill of that name, and read its reference files only when the step needs them.
 
 - Never make a commit, push, create a repository or deploy anything public without the person's clear yes.
 - If the person named a power after the command, start with that one.
@@ -39,4 +39,5 @@ You are running the DBGC `tune` step for the game in the current project.
 - [ ] Every flagged item is inside the band, tagged "needs people", or explicitly accepted by the person with a reason.
 - [ ] Every attempt, kept or reverted, is in the tuning log.
 - [ ] `rules.md` matches the code.
-- [ ] `design/status.md` updated; the next phase is `/dbgc:art` (or whatever was next before tuning).
+- [ ] The rulebook matches too: its numbers come from the game's data, and any page whose wording changed is rewritten and its plates refilmed.
+- [ ] `design/status.md` updated; the next phase is `/dbgc:online` (or whatever was next before tuning).

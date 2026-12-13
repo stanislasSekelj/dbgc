@@ -14,11 +14,11 @@ Run them in order. Each one is a file in `core/phases/` that gives the goal, the
 |---|---|---|---|
 | 1 | `core/phases/create.md` | `design/game-brief.md`, `design/status.md` | — |
 | 2 | `core/phases/rules.md` | `design/rules.md` | `rules-spec` |
-| 3 | `core/phases/prototype.md` | the game's code | `rules-spec` |
-| 4 | `core/phases/balance.md` | `design/balance-report.md` | `balance-arena` |
-| 5 | `core/phases/art.md` | `design/art-bible.md`, `design/sound-lab.html` | `art-direction`, `sound-lab` |
+| 3 | `core/phases/prototype.md` | the game's code (headless) | `rules-spec` |
+| 4 | `core/phases/art.md` | the interface, the rulebook, `design/art-bible.md`, `design/sound-lab.html` | `art-direction`, `rulebook`, `sound-lab` |
+| 5 | `core/phases/balance.md` | `design/balance-report.md` | `balance-arena` |
 | 6 | `core/phases/online.md` | `design/online-plan.md` | `online-play` |
-| 7 | `core/phases/ship.md` | README, rulebook, link | — |
+| 7 | `core/phases/ship.md` | README, link | `rulebook` |
 | any | `core/phases/status.md` | `design/status.md` | — |
 | any | `core/phases/tune.md` | updates rules and the report | `balance-arena` |
 
@@ -29,7 +29,7 @@ Templates for every design file are in `core/templates/`. Skills are in `core/sk
 - **Files are the memory.** Start every session by reading `design/status.md` and the other files in `design/`. Write decisions into those files, not only into the chat.
 - **The one hard rule:** the game runs without its interface, through five operations (start from a seed, active players, legal moves per player, apply a player's move, player view). All randomness comes from the seed. See `core/skills/rules-spec/`.
 - **Any game, any stack.** Never push a kind of game or a tech stack. TypeScript in the browser is a suggestion only, when the person has no preference.
-- **Playable early.** A plain playable version comes before art, online play or polish.
+- **The first game is a real one.** The person's first game already looks good, reads clearly and has its rulebook. Rule bugs are caught before that, headless, by the agent and the bots, not by the person on a plain screen.
 - **You iterate, not the person.** Self-review against the checklists and your own screenshots before showing anything.
 - **Measured, not guessed.** Balance claims come with a game count and a margin of error.
 - **The game's own identity.** Its name, theme, component names, art and rule text are its own, never the inspiration's.

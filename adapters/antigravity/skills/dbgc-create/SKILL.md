@@ -9,7 +9,7 @@ You are running the DBGC `create` step for the game in the current project.
 
 - Follow the phase below. It gives the goal, the files to read, the file to write and the exit check.
 - The game's own design files live in `design/` in the current project; create that folder if it is missing.
-- When the phase names a skill (`rules-spec`, `balance-arena`, `art-direction`, `sound-lab`, `online-play`), use the DBGC skill of that name, and read its reference files only when the step needs them.
+- When the phase names a skill (`rules-spec`, `balance-arena`, `art-direction`, `rulebook`, `sound-lab`, `online-play`), use the DBGC skill of that name, and read its reference files only when the step needs them.
 - Where the phase says `core/templates/<file>`, use the template of that name at the end of this skill. Everything this step needs is here or in the named skills.
 - Never make a commit, push, create a repository or deploy anything public without the person's clear yes.
 - Ask the interview questions one round (3 to 5 questions) at a time and wait for the answers. Every question accepts "pick for me". If the person typed a pitch after the command, treat it as the answer to the first question.
@@ -26,7 +26,7 @@ You are running the DBGC `create` step for the game in the current project.
 
 ## How to run the interview
 
-- Ask only what changes how the game is built. Look and feel wait until the game can be played (phase 5).
+- Ask only what changes how the game is built. Look and feel wait until the engine runs (phase 4).
 - Ask in short rounds of 3 to 5 questions. Use the agent's question tool when it has one, otherwise a numbered list in one message.
 - Every question accepts "pick for me". When the person says that, always make a pick: state it and the reason in one line, record it under **Picks made for the person**, and move on. A delegated answer is a pick, not an invention. For inspirations, pick one or two existing games whose mechanics fit the pitch and say which part fits; they are labelled as your pick, not as games the person loves.
 - If the person passed a pitch with the command, treat it as the answer to the first question.
@@ -156,15 +156,16 @@ _Kept up to date by every DBGC phase. `/dbgc:status` reads it. It shows what is 
 | 1 | Interview | `/dbgc:create` | `game-brief.md` | <not started / in progress / done / out of date> | |
 | 2 | Rules | `/dbgc:rules` | `rules.md` | | |
 | 3 | Prototype | `/dbgc:prototype` | the game's code | | |
-| 4 | Balance | `/dbgc:balance` | `balance-report.md` | | |
-| 5 | Art and sound | `/dbgc:art` | `art-bible.md`, `sound-lab.html` | | |
+| 4 | Art, rulebook and sound | `/dbgc:art` | `art-bible.md`, the rulebook, `sound-lab.html` | | |
+| 5 | Balance | `/dbgc:balance` | `balance-report.md` | | |
 | 6 | Online | `/dbgc:online` | `online-plan.md` | | |
-| 7 | Ship | `/dbgc:ship` | README, rulebook, link | | |
+| 7 | Ship | `/dbgc:ship` | README, link | | |
 
 ## Facts
 
 - First playable version: <date, or not yet>
 - Run the game: `<command>`
+- Film the rulebook's plates again: `<command>`
 - Run the contract checks: `<command>` — last passed: <date>
 - Run the arena: `<command>` — last run: <date>
 - Art feedback rounds so far: <n>

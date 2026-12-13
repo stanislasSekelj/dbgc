@@ -25,4 +25,4 @@
 - [ ] The person has read the rules summary and agreed.
 - [ ] `design/status.md`: phase 2 done, next is `/dbgc:prototype`.
 
-A rule change after the arena has run marks the balance report out of date in `status.md`, and phase 4 must be rerun.
+A rule change after the arena has run marks the balance report out of date in `status.md`, and phase 5 must be rerun. A rule change after phase 4 also means updating the rulebook page and refilming its plates.

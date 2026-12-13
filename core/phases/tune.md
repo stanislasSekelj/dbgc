@@ -21,4 +21,5 @@
 - [ ] Every flagged item is inside the band, tagged "needs people", or explicitly accepted by the person with a reason.
 - [ ] Every attempt, kept or reverted, is in the tuning log.
 - [ ] `rules.md` matches the code.
-- [ ] `design/status.md` updated; the next phase is `/dbgc:art` (or whatever was next before tuning).
+- [ ] The rulebook matches too: its numbers come from the game's data, and any page whose wording changed is rewritten and its plates refilmed.
+- [ ] `design/status.md` updated; the next phase is `/dbgc:online` (or whatever was next before tuning).

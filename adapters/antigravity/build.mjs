@@ -40,7 +40,7 @@ const COMMANDS = {
     templates: ["rules.md"],
   },
   prototype: {
-    description: "DBGC: build a plain, playable, headless-first version of the game and pass the contract checks",
+    description: "DBGC: build the rules engine headless, pass the contract checks, and play it to the end with the agent and bots",
     templates: [],
   },
   balance: {
@@ -48,17 +48,17 @@ const COMMANDS = {
     templates: ["balance-report.md"],
   },
   art: {
-    description: "DBGC: settle an art direction, build it, self-review screenshots, get a fresh-eyes review, and tune sounds",
+    description: "DBGC: build the look and a readable table, the rulebook inside the game, the person's first game, and the sound lab",
     templates: ["art-bible.md", "sound-settings.json", "sound-settings.schema.json"],
     extra:
-      "For the fresh-eyes review, use the `fresh-eyes` subagent from the DBGC plugin. Give it only the screenshot file paths and the path of design/art-bible.md, never code or other context.",
+      "For the fresh-eyes reviews, use the `fresh-eyes` subagent from the DBGC plugin, never with code or other context. For the look: only the screenshot file paths and the path of design/art-bible.md. For the rulebook check: only the rulebook page screenshots and a questions file, with a new subagent each time.",
   },
   online: {
     description: "DBGC: make the game playable online with a decision tree, a checklist and the Cloudflare Workers relay recipe",
     templates: ["online-plan.md"],
   },
   ship: {
-    description: "DBGC: deploy, write the README and the rulebook in the game's own words, and check licences and identity",
+    description: "DBGC: deploy, write the README, bring the rulebook up to date, and check licences and identity",
     templates: [],
   },
   status: {
@@ -88,7 +88,7 @@ function commandSkill(name, spec) {
     "",
     "- Follow the phase below. It gives the goal, the files to read, the file to write and the exit check.",
     "- The game's own design files live in `design/` in the current project; create that folder if it is missing.",
-    "- When the phase names a skill (`rules-spec`, `balance-arena`, `art-direction`, `sound-lab`, `online-play`), use the DBGC skill of that name, and read its reference files only when the step needs them.",
+    "- When the phase names a skill (`rules-spec`, `balance-arena`, `art-direction`, `rulebook`, `sound-lab`, `online-play`), use the DBGC skill of that name, and read its reference files only when the step needs them.",
     spec.templates.length
       ? "- Where the phase says `core/templates/<file>`, use the template of that name at the end of this skill. Everything this step needs is here or in the named skills."
       : "",

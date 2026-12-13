@@ -9,7 +9,7 @@ You are running the DBGC `rules` step for the game in the current project.
 
 - Follow the phase below. It gives the goal, the files to read, the file to write and the exit check.
 - The game's own design files live in `design/` in the current project; create that folder if it is missing.
-- When the phase names a skill (`rules-spec`, `balance-arena`, `art-direction`, `sound-lab`, `online-play`), use the DBGC skill of that name, and read its reference files only when the step needs them.
+- When the phase names a skill (`rules-spec`, `balance-arena`, `art-direction`, `rulebook`, `sound-lab`, `online-play`), use the DBGC skill of that name, and read its reference files only when the step needs them.
 - Where the phase says `core/templates/<file>`, use the template of that name at the end of this skill. Everything this step needs is here or in the named skills.
 - Never make a commit, push, create a repository or deploy anything public without the person's clear yes.
 
@@ -42,7 +42,7 @@ You are running the DBGC `rules` step for the game in the current project.
 - [ ] The person has read the rules summary and agreed.
 - [ ] `design/status.md`: phase 2 done, next is `/dbgc:prototype`.
 
-A rule change after the arena has run marks the balance report out of date in `status.md`, and phase 4 must be rerun.
+A rule change after the arena has run marks the balance report out of date in `status.md`, and phase 5 must be rerun. A rule change after phase 4 also means updating the rulebook page and refilming its plates.
 
 ---
 

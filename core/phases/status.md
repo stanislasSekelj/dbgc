@@ -16,7 +16,7 @@
 4. Reply in this shape, and nothing longer:
 
 ```
-Done: create, rules, prototype (first playable on 2026-12-14)
+Done: create, rules, prototype, art (first playable on 2026-12-14)
 Out of date: balance report (rules changed since)
 Next: /dbgc:balance — rerun the arena after the rule change
 Open questions: 2 (in game-brief.md)

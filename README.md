@@ -22,7 +22,7 @@ Inside a Claude Code session, the same thing in two steps is `/plugin marketplac
 
 Either way, DBGC's marketplace is added to your user settings, even with `--scope project`. To try DBGC without installing anything, clone this repository and start Claude Code in your game's folder with `claude --plugin-dir <path to the clone>`.
 
-## Your first playable game, in one session
+## Your first game
 
 Make an empty folder for your game, open Claude Code there, and run:
 
@@ -30,7 +30,7 @@ Make an empty folder for your game, open Claude Code there, and run:
 /dbgc:create
 ```
 
-Answer a few short rounds of questions (any question accepts "pick for me"). Then run `/dbgc:rules` and `/dbgc:prototype`. By the end of the first session you have a plain but playable version of your game: no art yet, on purpose. Styling before the rules are fun gets thrown away.
+Answer a few short rounds of questions (any question accepts "pick for me"). Then run `/dbgc:rules`, `/dbgc:prototype` and `/dbgc:art`. The agent builds the rules engine and plays it against bots first, so rule bugs are caught before you see anything. Your first game is already a good-looking one, with a table you can read at a glance and a rulebook inside the game, so you can play it without knowing the rules by heart, and have fun building on it.
 
 ## The commands
 
@@ -38,11 +38,11 @@ Answer a few short rounds of questions (any question accepts "pick for me"). The
 |---|---|---|
 | `/dbgc:create` | The interview | `design/game-brief.md` |
 | `/dbgc:rules` | Rules with nothing left open | `design/rules.md` |
-| `/dbgc:prototype` | Playable and plain, runs headless | the game's code |
+| `/dbgc:prototype` | The rules engine, headless, played by the agent and bots | the game's code |
+| `/dbgc:art` | The look, a readable table, the rulebook, your first game, the sound lab | the interface, the rulebook, `design/art-bible.md` |
 | `/dbgc:balance` | Bots that play to win, and the arena | `design/balance-report.md` |
-| `/dbgc:art` | Art direction, reviews, and the sound lab | `design/art-bible.md`, `design/sound-lab.html` |
 | `/dbgc:online` | Rooms, reconnects, bots in empty seats, hosting | `design/online-plan.md` |
-| `/dbgc:ship` | Deploy, README, rulebook | a link to send your friends |
+| `/dbgc:ship` | Deploy, README, licences | a link to send your friends |
 | `/dbgc:status` | What is done and what is next | `design/status.md` |
 | `/dbgc:tune` | Fix a flagged power and rerun the arena | updates the report |
 
@@ -71,7 +71,7 @@ Then type `/dbgc-create` in a fresh folder (Antigravity has no `:` in command na
 ```
 core/
   phases/      one file per command: goal, inputs, output file, exit check
-  skills/      rules-spec, balance-arena, art-direction, sound-lab, online-play
+  skills/      rules-spec, balance-arena, art-direction, rulebook, sound-lab, online-play
   templates/   game-brief, rules, art-bible, balance-report, online-plan, status, sound-settings.json
   examples/    small reference snippets in several stacks (coming)
 adapters/

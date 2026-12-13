@@ -9,7 +9,7 @@ You are running the DBGC `online` step for the game in the current project.
 
 - Follow the phase below. It gives the goal, the files to read, the file to write and the exit check.
 - The game's own design files live in `design/` in the current project; create that folder if it is missing.
-- When the phase names a skill (`rules-spec`, `balance-arena`, `art-direction`, `sound-lab`, `online-play`), use the DBGC skill of that name, and read its reference files only when the step needs them.
+- When the phase names a skill (`rules-spec`, `balance-arena`, `art-direction`, `rulebook`, `sound-lab`, `online-play`), use the DBGC skill of that name, and read its reference files only when the step needs them.
 - Where the phase says `core/templates/<file>`, use the template of that name at the end of this skill. Everything this step needs is here or in the named skills.
 - Never make a commit, push, create a repository or deploy anything public without the person's clear yes.
 

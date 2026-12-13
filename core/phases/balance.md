@@ -1,4 +1,4 @@
-# Phase 4 — balance: bots and the arena
+# Phase 5 — balance: bots and the arena
 
 **Command:** `/dbgc:balance`
 **Goal:** Bots that play to win, and a measured win rate with a margin of error for every seat, power, faction and add-on. Anything outside the band is flagged before players meet it.
@@ -22,4 +22,4 @@
 - [ ] Every power took effect in a meaningful share of the games it was in (the report lists the rate).
 - [ ] Every seat, power, faction and add-on is inside the band, or tagged "needs people" and listed as untested.
 - [ ] Every number in the report shows its game count and margin of error.
-- [ ] `design/status.md`: phase 4 done (or "flagged, tuning"), next is `/dbgc:tune` or `/dbgc:art`.
+- [ ] `design/status.md`: phase 5 done (or "flagged, tuning"), next is `/dbgc:tune` or `/dbgc:online`.

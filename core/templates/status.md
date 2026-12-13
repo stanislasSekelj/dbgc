@@ -9,15 +9,16 @@ _Kept up to date by every DBGC phase. `/dbgc:status` reads it. It shows what is 
 | 1 | Interview | `/dbgc:create` | `game-brief.md` | <not started / in progress / done / out of date> | |
 | 2 | Rules | `/dbgc:rules` | `rules.md` | | |
 | 3 | Prototype | `/dbgc:prototype` | the game's code | | |
-| 4 | Balance | `/dbgc:balance` | `balance-report.md` | | |
-| 5 | Art and sound | `/dbgc:art` | `art-bible.md`, `sound-lab.html` | | |
+| 4 | Art, rulebook and sound | `/dbgc:art` | `art-bible.md`, the rulebook, `sound-lab.html` | | |
+| 5 | Balance | `/dbgc:balance` | `balance-report.md` | | |
 | 6 | Online | `/dbgc:online` | `online-plan.md` | | |
-| 7 | Ship | `/dbgc:ship` | README, rulebook, link | | |
+| 7 | Ship | `/dbgc:ship` | README, link | | |
 
 ## Facts
 
 - First playable version: <date, or not yet>
 - Run the game: `<command>`
+- Film the rulebook's plates again: `<command>`
 - Run the contract checks: `<command>` — last passed: <date>
 - Run the arena: `<command>` — last run: <date>
 - Art feedback rounds so far: <n>

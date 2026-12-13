@@ -19,7 +19,7 @@ The manifest is `.claude-plugin/plugin.json` at the top of the repository, not i
 
 ## Skill names
 
-The skills are called `rules-spec`, `balance-arena`, `art-direction`, `sound-lab` and `online-play`. In Claude Code, a plugin's skills can also be called like commands (`/dbgc:<skill>`), so a skill named `rules` would clash with the `/dbgc:rules` command.
+The skills are called `rules-spec`, `balance-arena`, `art-direction`, `rulebook`, `sound-lab` and `online-play`. In Claude Code, a plugin's skills can also be called like commands (`/dbgc:<skill>`), so a skill named `rules` would clash with the `/dbgc:rules` command.
 
 ## Try it locally
 
